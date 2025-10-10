@@ -2,15 +2,15 @@ import pandas as pd
 import re
 import numpy as np
 
-# --- 1. Configuration des fichiers et colonnes ---
-INPUT_FILENAME = './facebook_posts_clean.csv'
-OUTPUT_FILENAME = './avis_uvbf_facebook_clean.csv' # Nouveau nom de fichier pour la version finale
+#  Configuration des fichiers et colonnes 
+INPUT_FILENAME = '../../data/raw/csv.csv'  # Chemin vers le fichier brut 
+OUTPUT_FILENAME = './csv.csv' # Nouveau nom de fichier pour la version finale
 
 # Noms des colonnes que nous voulons donner après avoir ignoré la première ligne
 COL_NAMES = ['Date_Heure_GMT', 'Avis_Positif', 'Avis_Negatif']
 
 
-# --- 2. Fonction de Nettoyage de Texte (inchangée) ---
+#  Fonction de Nettoyage de Texte 
 def clean_text(text):
     if pd.isna(text) or text is None or str(text).strip() == '':
         return ''
@@ -22,7 +22,7 @@ def clean_text(text):
     return text
 
 
-# --- 3. Chargement, Nettoyage et Standardisation des Données ---
+# Chargement, Nettoyage et Standardisation des Données 
 
 try:
     df = pd.read_csv(
@@ -31,7 +31,7 @@ try:
         header=None,
         names=COL_NAMES,
         engine='python',
-        skiprows=1  # Ignore la première ligne (les questions/en-tête)
+        skiprows=1  
     )
     
     # Nettoyage initial des guillemets
@@ -47,14 +47,13 @@ try:
     df['Date_Heure'] = pd.to_datetime(df['Date_Heure_GMT'], format='%Y/%m/%d %I:%M:%S %p %Z', errors='coerce')
 
 
-    # --- 4. Étape de Robustesse : Suppression des Lignes Non Valides ---
+    #  Suppression des Lignes Non Valides 
     
     initial_count = len(df)
 
-    # Condition 1: Supprimer les lignes où la date est NaT (invalide)
     df.dropna(subset=['Date_Heure'], inplace=True)
     
-    # Condition 2: Supprimer les lignes où les deux avis nettoyés sont vides (doublons ou lignes vides)
+    # Supprimer les lignes où les deux avis nettoyés sont vides 
     df = df[
         (df['Avis_Positif_Clean'] != '') | (df['Avis_Negatif_Clean'] != '')
     ]
@@ -69,11 +68,11 @@ try:
     final_cols = ['Date_Heure', 'Avis_Positif_Clean', 'Avis_Negatif_Clean', 'Avis_Positif', 'Avis_Negatif']
     df[final_cols].to_csv(OUTPUT_FILENAME, index=False, encoding='utf-8')
 
-    print("\n--- ✅ Nettoyage Terminé (Version Robuste) ! ---")
+    print("\nNettoyage Terminé (Version Robuste) ! ")
     print(f"Les données finales utilisables ont été sauvegardées dans : **{OUTPUT_FILENAME}**")
     print(f"Nombre d'avis FINAUX utilisables : {final_count}")
     
-    print("\n--- Aperçu FINAL des données nettoyées ---")
+    print("\nAperçu FINAL des données nettoyées ")
     print(df[['Date_Heure', 'Avis_Positif_Clean', 'Avis_Negatif_Clean']].head())
 
 except Exception as e:

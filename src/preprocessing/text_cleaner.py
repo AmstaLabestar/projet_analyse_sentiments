@@ -50,7 +50,7 @@ def clean_text(text):
 print("📂 Chargement et préparation des fichiers...")
 
 # Fichier 1 : Données Facebook (déjà nettoyées/structurées)
-df_fb = pd.read_csv("./facebook_posts_clean.csv")
+df_fb = pd.read_csv("../../data/raw/csv.csv")
 # Assumer que la colonne du texte nettoyé est 'clean_text' ou 'text'
 if "text" not in df_fb.columns:
     df_fb = df_fb.rename(columns={"clean_text": "text"})
@@ -60,7 +60,7 @@ print(f"  - Facebook : {len(df_fb)} lignes. Colonne utilisée: 'text'")
 
 # Fichier 2 : Données Collecte (BRUT, nécessite re-nettoyage initial)
 # Assurez-vous que le chemin et le nom sont corrects
-COLLECTE_PATH = "./avis_uvbf_final_clean.csv" # Assurez-vous que c'est le bon chemin et nom!
+COLLECTE_PATH = "./avis_clean.csv" # Assurez-vous que c'est le bon chemin et nom!
 
 try:
     df_coll_raw = pd.read_csv(

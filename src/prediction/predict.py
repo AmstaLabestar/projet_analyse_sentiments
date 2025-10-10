@@ -6,15 +6,15 @@ import joblib
 
 # --- 1. Configuration des chemins ---
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-PIPELINE_PATH = os.path.join(BASE_DIR, "../../models/best_pipeline.pkl")
-ENCODER_PATH = os.path.join(BASE_DIR, "../../models/label_encoder.pkl")
+PIPELINE_PATH = os.path.join(BASE_DIR, "../training/best_pipeline.pkl")
+ENCODER_PATH = os.path.join(BASE_DIR, "../training/label_encoder.pkl")
 
-# --- 2. Chargement du pipeline et du label encoder ---
-print("📂 Chargement du pipeline et du label encoder...")
+#  Chargement du pipeline et du label encoder 
+print(" Chargement du pipeline et du label encoder...")
 pipeline = joblib.load(PIPELINE_PATH)
 label_encoder = joblib.load(ENCODER_PATH)
 
-# --- 3. Fonction prédiction ---
+# Fonction prédiction
 def predict_text(texts):
     preds = pipeline.predict(texts)
     labels = label_encoder.inverse_transform(preds)
@@ -30,7 +30,7 @@ def predict_text(texts):
 
     return list(zip(labels, confidences))
 
-# --- 4. Mode CSV ---
+# Mode CSV 
 def predict_from_csv(csv_path, text_column="text"):
     if not os.path.exists(csv_path):
         print(f"❌ Fichier introuvable : {csv_path}")

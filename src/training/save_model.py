@@ -37,5 +37,5 @@ vectorizer_path = os.path.join(models_dir, "tfidf_vectorizer.pkl")
 joblib.dump(model, model_path)
 joblib.dump(vectorizer, vectorizer_path)
 
-print(f"✅ Modèle sauvegardé: {model_path}")
-print(f"✅ Vectorizer sauvegardé: {vectorizer_path}")
+print(f" Modèle sauvegardé: {model_path}")
+print(f" Vectorizer sauvegardé: {vectorizer_path}")

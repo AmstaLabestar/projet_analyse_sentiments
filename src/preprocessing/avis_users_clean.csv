@@ -1,0 +1,179 @@
+post_id,clean_text,sentiment,label
+1,"Formation solide en gestion, les cours sont disponibles et bien structurés. Les 10Go mensuels sont très utiles.",positif,1
+2,"Promotion 2022 toujours pas finie ! Pas d'attestations, impossible de postuler au FONER. Situation désespérante.",négatif,0
+3,Très content de la formation. Les TP en présentiel sont bien organisés.,positif,1
+4,"2 semestres d'examens en 2 semaines, puis 5 mois d'attente pour les résultats. Organisation catastrophique.",négatif,0
+5,Flexibilité parfaite pour travailler en parallèle. Les ENO sont bien répartis dans le pays.,positif,1
+6,Cours qui arrivent par vagues : 5 mois sans rien puis tout déverse en juin. Impossible de suivre.,négatif,0
+7,L'ordinateur à 85% de subvention m'a vraiment aidé. Bon rapport qualité-prix.,positif,1
+8,Session de rattrapage alors qu'on n'a pas fini les cours normaux. Incompréhensible !,négatif,0
+9,Les devoirs en ligne sont pratiques et les corrections rapides.,positif,1
+10,"Erreurs dans les résultats, délais de correction interminables. Administration dépassée.",négatif,0
+11,Formation gratuite de qualité. Le projet est une réussite pour nous.,positif,1
+12,Aucune transparence sur les délais. On vit dans l'incertitude permanente.,négatif,0
+13,"Encadrement de qualité, professeurs disponibles. Très satisfaite.",positif,1
+14,Impossible d'avoir un bulletin pour mon emploi. Ça fait 1 an que j'attends.,négatif,0
+15,Les 10Go permettent de bien suivre les cours en ligne. Bonne initiative.,positif,1
+16,"Même après rattrapage, nouveau délai de 2 mois pour les corrections. C'est un cercle vicieux.",négatif,0
+17,"Calendar bien respecté, formations adaptées au marché. Excellent.",positif,1
+18,La filière est l'exemple parfait de ce qu'il ne faut pas faire.,négatif,0
+19,"Gratuité et flexibilité, que demander de plus ? Très reconnaissante.",positif,1
+20,"5 mois sans activité, puis surcharge de travail. Équilibre impossible.",négatif,0
+21,"Matériel pédagogique de qualité, plateforme intuitive. Bonne expérience.",positif,1
+22,On est la génération sacrifiée de l'UV-BF. À éviter absolument.,négatif,0
+23,"Formation pratique, compétences directement utilisables en entreprise.",positif,1
+24,Problèmes techniques fréquents sur la plateforme pendant les examens.,négatif,0
+25,Suivi personnalisé de qualité. Les tuteurs répondent rapidement.,positif,1
+26,Promotion 2022 abandonnée par l'administration. Honteux.,négatif,0
+27,Accessibilité géographique excellente grâce aux ENO.,positif,1
+28,Aucun plan de rattrapage crédible.,négatif,0
+29,Équipements de qualité dans les ENO. Bon environnement de travail.,positif,1
+30,Délai de 8 mois pour avoir une simple attestation de scolarité.,négatif,0
+31,"Formation gratuite de cette qualité, c'est exceptionnel.",positif,1
+32,Mauvaise planification des ressources pédagogiques.,négatif,0
+33,Débouchés professionnels réels après la formation. Contenu pertinent.,positif,1
+34,Manque cruel de professeurs spécialisés.,négatif,0
+35,Adaptation parfaite aux contraintes des étudiants travailleurs.,positif,1
+36,Absence totale de coordination entre les différents services.,négatif,0
+37,Progression pédagogique logique et bien étalée dans le temps.,positif,1
+38,Taux d'échec anormalement élevé dans notre filière.,négatif,0
+39,Support technique réactif pour les problèmes de connexion.,positif,1
+40,Programme non adapté au marché local.,négatif,0
+41,Évaluations régulières et constructives. Bon suivi.,positif,1
+42,Infrastructure informatique insuffisante pour les pratiques.,négatif,0
+43,Pédagogie innovante qui motive les apprentissages.,positif,1
+44,Manque de transparence sur les critères d'évaluation.,négatif,0
+45,Visites techniques bien organisées. Approche pratique appréciable.,positif,1
+46,Retards de paiement des enseignants affectent la qualité des cours.,négatif,0
+47,Communauté étudiante active et solidaire.,positif,1
+48,Absence de médiation pour les conflits étudiants-administration.,négatif,0
+49,Certification reconnue par les employeurs locaux.,positif,1
+50,Charge de travail excessive pendant les périodes d'examens.,négatif,0
+51,Formation continue de qualité pour les enseignants.,positif,1
+52,Inégalité de traitement entre les différentes filières.,négatif,0
+53,Laboratoires bien équipés pour les travaux pratiques.,positif,1
+54,Manque d'accompagnement pour la recherche de stage.,négatif,0
+55,Projets pratiques tout au long de la formation.,positif,1
+56,Désorganisation totale des emplois du temps.,négatif,0
+57,Bibliothèque numérique bien fournie.,positif,1
+58,Communication inexistante de l'administration en cas de problème.,négatif,0
+59,Formation qui répond aux besoins du terrain.,positif,1
+60,Promesses non tenues sur les débouchés professionnels.,négatif,0
+61,Encadrement rapproché pendant les projets de fin d'études.,positif,1
+62,Infrastructure des ENO inadaptée aux besoins.,négatif,0
+63,Partenariats avec des entreprises pour l'insertion professionnelle.,positif,1
+64,Programme non actualisé aux nouvelles technologies.,négatif,0
+65,Formation en adéquation avec les standards internationaux.,positif,1
+66,Manque de reconnaissance du diplôme par les employeurs.,négatif,0
+67,Pédagogie différenciée qui respecte les rythmes d'apprentissage.,positif,1
+68,Absence de tutorat individualisé pour les étudiants en difficulté.,négatif,0
+69,Formation pratique avec du matériel professionnel.,positif,1
+70,Manque de coordination entre les enseignants de la même matière.,négatif,0
+71,Projets innovants encouragés et soutenus.,positif,1
+72,Evaluation non alignée avec les contenus enseignés.,négatif,0
+73,Formation qui développe l'esprit d'entrepreneuriat.,positif,1
+74,Charge administrative excessive pour les simples démarches.,négatif,0
+75,Formation qui valorise les pratiques locales.,positif,1
+76,Manque de transparence dans l'organisation des rattrapages.,négatif,0
+77,Opportunités de mobilité internationale accessibles.,positif,1
+78,Absence de suivi des diplômés.,négatif,0
+79,Formation qui anticipe les besoins futurs du marché.,positif,1
+80,Retards dans la mise à disposition des supports de cours.,négatif,0
+81,Réseau d'anciens actif et utile pour l'insertion.,positif,1
+82,Inégalités dans l'accès aux ressources selon les ENO.,négatif,0
+83,Formation qui améliore réellement les pratiques professionnelles.,positif,1
+84,Manque de considération pour les suggestions des étudiants.,négatif,0
+85,Formation exigeante mais très formatrice.,positif,1
+86,Problèmes récurrents de connexion pendant les évaluations en ligne.,négatif,0
+87,Compétences techniques solides acquises durant la formation.,positif,1
+88,Manque de projets pratiques.,négatif,0
+89,Formation qui booste la confiance en soi professionnelle.,positif,1
+90,Délais d'attente trop longs pour les rendez-vous administratifs.,négatif,0
+91,Approche par compétences efficace pour l'apprentissage.,positif,1
+92,Manque de visibilité sur l'avenir de la filière.,négatif,0
+93,Enseignants experts dans leur domaine.,positif,1
+94,Absence de réponse aux mails de l'administration.,négatif,0
+95,Formation qui ouvre des perspectives internationales.,positif,1
+96,Manque d'investissement dans les équipements informatiques.,négatif,0
+97,Pédagogie active qui implique réellement les étudiants.,positif,1
+98,Sentiment d'abandon de la part de l'institution.,négatif,0
+99,Formation qui répond aux défis éducatifs actuels.,positif,1
+100,Aucune amélioration visible malgré nos nombreuses alertes.,négatif,0
+101,"Beaucoup de retard dans les cours, on a été longtemps sans enseignement.",négatif,0
+102,"Beaucoup de retard dans les cours. 10 Go/mois pour chaque étudiant, c'est pas mal du tout Programme 1 etud = 1 ordi subventionné à 85%, top!",mixte,2
+103,"Deux sessions composées en même temps sur deux semaines, impossible d'apprendre correctement.",négatif,0
+104,"10 Go/mois pour chaque etud, c'est pas mal du tout Comparé aux universites classiques du BF, c'est une aubaine.",positif,1
+105,"Programme 1 etud = 1 ordi subventionné à 85%, top!",positif,1
+106,"Le forum est vide, personne n'aide vraiment les étudiants. 10 Go/mois pour chaque étudiant, c'est pas mal du tout.",mixte,2
+107,"Deux sessions composées en même temps sur deux semaines, impossible d'apprendre correctement. Difficulté à obtenir l'aide FONER à cause du retard administratif.",négatif,0
+108,"Comparé aux universités classiques du BF, c'est une aubaine.",positif,1
+109,"Deux sessions composées en même temps sur deux semaines, impossible d'apprendre correctement. Beaucoup de retard dans les cours.",négatif,0
+110,"Il y a des devoirs (40% en ligne) et des examens (60% sur table). 10 Go/mois pour chaque étudiant, c'est pas mal du tout.",positif,1
+111,"Il y a des devoirs (40% en ligne) et des examens (60% sur table). Problèmes de notes et lourdeur administrative, frustrant.",négatif,0
+112,"10 Go/mois, ordi subventionné à 85%, accès aux cours avant les séances en ligne, très pratique!",positif,1
+113,"Deux sessions composées en même temps sur deux semaines, impossible d'apprendre correctement. Beaucoup de retard dans les cours.",négatif,0
+114,"Comparé aux universites classiques du BF, c'est une aubaine. Le projet UVBF est utile, les cours sont flexibles.",positif,1
+115,"10 Go/mois pour chaque étudiant, c'est pas mal du tout. Programme 1 etud = 1 ordi subventionné à 85%, top!",positif,1
+116,"Le projet UVBF est utile, les cours sont flexibles. Difficulté à obtenir l'aide FONER à cause du retard administratif. Cours compressés de juin à septembre.",mixte,2
+117,"Retard dans les cours, forum vide. Accès aux cours avant les séances en ligne, très pratique!",mixte,2
+118,"Problèmes de notes et lourdeur administrative, frustrant. Comparé aux universités classiques du BF, c'est une aubaine.",mixte,2
+119,"Cours compressés de juin à septembre. Problèmes de notes et lourdeur administrative, frustrant. Difficulté à obtenir l'aide FONER.",négatif,0
+120,"Le projet UVBF est utile, les cours sont flexibles. Accès aux cours avant les séances en ligne, 10 Go/mois, mais forum vide, problèmes de notes/administration et sessions d'examens trop proches.",mixte,2
+121,"Certaines filières marchent bien, d'autres rencontrent des problèmes logistiques.",mixte,2
+122,"Difficulté à obtenir l'aide FONER. Certaines filières marchent bien, d'autres rencontrent des problèmes. Chaque module a ses tests.",mixte,2
+123,"Accès aux cours avant les séances en ligne, très pratique! La plateforme existe, mais la communication pourrait être meilleure.",mixte,2
+124,"Accès aux cours avant les séances en ligne, aubaine comparé aux universités classiques, mais difficulté à obtenir l'aide FONER et problèmes logistiques dans certaines filières.",mixte,2
+125,"10 Go/mois pour chaque étudiant, c'est pas mal du tout.",positif,1
+126,"Beaucoup de retard dans les cours. Programme 1 etud = 1 ordi subventionné à 85%, top!",mixte,2
+127,Difficulté à obtenir l'aide FONER à cause du retard administratif. Cours compressés de juin à septembre.,négatif,0
+128,"Le projet UVBF est utile, les cours sont flexibles.",positif,1
+129,"Chaque module a ses tests, ca aide à mieux comprendre. Le forum est vide, personne n'aide vraiment les étudiants.",mixte,2
+130,"Chaque module a ses tests, ca aide à mieux comprendre.",positif,1
+131,Beaucoup de retard dans les cours. Deux sessions composées en même temps sur deux semaines.,négatif,0
+132,"Chaque module a ses tests, devoirs en ligne/examens sur table, mais cours compressés de juin à septembre.",mixte,2
+133,"Le forum est vide. Chaque module a ses tests, le projet UVBF est utile et les cours sont flexibles.",mixte,2
+134,Chaque module a ses tests. Il y a des devoirs (40% en ligne) et des examens (60% sur table).,positif,1
+135,"Le forum est vide, personne n'aide vraiment. Difficulté à obtenir l'aide FONER à cause du retard administratif.",négatif,0
+136,"Comparé aux universités classiques, c'est une aubaine, cours flexibles et projet utile. Cependant, le forum est vide et l'aide est absente.",mixte,2
+137,"Chaque module a ses tests. Comparé aux universités classiques du BF, c'est une aubaine.",positif,1
+138,Problèmes de notes et lourdeur administrative. Deux sessions composées en même temps sur deux semaines.,négatif,0
+139,"Chaque module a ses tests, ca aide à mieux comprendre.",positif,1
+140,"Problèmes de notes et lourdeur administrative, frustrant.",négatif,0
+141,"Certaines filières marchent bien, d'autres rencontrent des problèmes logistiques. Difficulté à obtenir l'aide FONER.",mixte,2
+142,"Beaucoup de retard dans les cours, mais accès aux cours avant les séances en ligne, très pratique!",mixte,2
+143,"Problèmes de notes et lourdeur administrative, frustrant. Comparé aux universités classiques du BF, c'est une aubaine.",mixte,2
+144,"Devoirs en ligne/examens sur table, certaines filières marchent bien, mais forum vide et problèmes logistiques dans d'autres filières.",mixte,2
+145,"Les etud peuvent accéder aux cours avant les séances en ligne, très pratique!",positif,1
+146,Il y a des devoirs (40% en ligne) et des examens (60% sur table).,positif,1
+147,"Forum vide, mais aubaine comparé aux universites classiques et accès aux cours avant les séances en ligne.",mixte,2
+148,"Chaque module a ses tests. Comparé aux universites classiques du BF, c'est une aubaine.",positif,1
+149,"Ordi subventionné et cours flexibles/projet utile, mais forum vide.",mixte,2
+150,"Le projet UVBF est utile, les cours sont flexibles.",positif,1
+151,"Ordi subventionné, mais cours compressés de juin à septembre.",mixte,2
+152,"Le projet UVBF est utile, les cours sont flexibles.",positif,1
+153,Chaque module a ses tests. Il y a des devoirs (40% en ligne) et des examens (60% sur table).,positif,1
+154,"10 Go/mois pour chaque etud, c'est pas mal du tout.",positif,1
+155,Cours compressés de juin à septembre.,négatif,0
+156,"Comparé aux universités classiques, c'est une aubaine, projet utile et cours flexibles, mais le forum est vide.",mixte,2
+157,Cours compressés de juin à septembre.,négatif,0
+158,"Devoirs en ligne/examens sur table, projet utile et cours flexibles, mais forum vide.",mixte,2
+159,"Chaque module a ses tests, 10 Go/mois, projet utile et cours flexibles.",positif,1
+160,"Ordi subventionné. Certaines filières marchent bien, mais problèmes logistiques dans d'autres et difficulté à obtenir l'aide FONER.",mixte,2
+161,"La plateforme existe, mais la communication pourrait être meilleure. Problèmes de notes et lourdeur administrative.",négatif,0
+162,"Chaque module a ses tests. La plateforme existe, mais la communication pourrait être meilleure.",mixte,2
+163,"Projet utile, cours flexibles, tests par module, 10 Go/mois. Forum vide et communication à améliorer.",mixte,2
+164,"Devoirs en ligne/examens sur table, projet utile et cours flexibles, mais cours compressés.",mixte,2
+165,Deux sessions composées en même temps sur deux semaines.,négatif,0
+166,"La plateforme existe, mais la communication pourrait être meilleure.",positif,1
+167,Cours compressés de juin à septembre.,négatif,0
+168,"Chaque module a ses tests, ca aide à mieux comprendre.",positif,1
+169,"Comparé aux universites classiques du BF, c'est une aubaine, mais difficulté à obtenir l'aide FONER.",mixte,2
+170,Difficulté à obtenir l'aide FONER à cause du retard administratif.,négatif,0
+171,"Chaque module a ses tests. Accès aux cours avant les séances en ligne, très pratique!",positif,1
+172,"Forum vide, mais aubaine comparé aux universites classiques et accès aux cours avant les séances en ligne.",mixte,2
+173,Cours compressés de juin à septembre.,négatif,0
+174,"10 Go/mois et aubaine comparé aux universites classiques, mais forum vide.",mixte,2
+175,"L'idée de rester à la maison pour suivre les cours est super, mais il faut améliorer la plateforme.",mixte,2
+176,"Toujours des retards dans les notes, ça décourage vraiment les étudiants.",négatif,0
+177,"Le prêt FONER aide beaucoup, mais l'administration est trop lente.",mixte,2
+178,Avec 10 Go par mois on ne peut pas vraiment suivre les cours vidéo.,négatif,0
