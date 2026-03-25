@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+joblib
+scipy
+matplotlib
+seaborn
+wordcloud
+streamlit
+spacy
+nltk
+transformers
+torch
+selenium
+webdriver-manager
+beautifulsoup4

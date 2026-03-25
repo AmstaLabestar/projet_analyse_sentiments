@@ -1,79 +1,43 @@
+import os
+
 import pandas as pd
-import re
-import numpy as np
-
-#  Configuration des fichiers et colonnes 
-INPUT_FILENAME = '../../data/raw/csv.csv'  # Chemin vers le fichier brut 
-OUTPUT_FILENAME = './csv.csv' # Nouveau nom de fichier pour la version finale
-
-# Noms des colonnes que nous voulons donner après avoir ignoré la première ligne
-COL_NAMES = ['Date_Heure_GMT', 'Avis_Positif', 'Avis_Negatif']
 
 
-#  Fonction de Nettoyage de Texte 
-def clean_text(text):
-    if pd.isna(text) or text is None or str(text).strip() == '':
-        return ''
-    
-    text = str(text).lower()
-    text = re.sub(r'[\r\n\t]+', ' ', text)
-    text = re.sub(r'[^a-z0-9àâéèêëîïôœùûüÿç\s]', ' ', text)
-    text = re.sub(r'\s+', ' ', text).strip()
-    return text
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+ROOT_DIR = os.path.abspath(os.path.join(BASE_DIR, "../../"))
+INPUT_FILE = os.path.join(ROOT_DIR, "data", "raw", "collecte.csv")
+OUTPUT_FILE = os.path.join(ROOT_DIR, "data", "processed", "collecte_normalized.csv")
 
 
-# Chargement, Nettoyage et Standardisation des Données 
-
-try:
-    df = pd.read_csv(
-        INPUT_FILENAME, 
-        sep='","',
-        header=None,
-        names=COL_NAMES,
-        engine='python',
-        skiprows=1  
-    )
-    
-    # Nettoyage initial des guillemets
-    for col in COL_NAMES:
-        df[col] = df[col].astype(str).str.replace('^"|"$', '', regex=True).str.strip()
-
-    # Application du nettoyage de texte
-    df['Avis_Positif_Clean'] = df['Avis_Positif'].apply(clean_text)
-    df['Avis_Negatif_Clean'] = df['Avis_Negatif'].apply(clean_text)
-
-    # Standardisation de la colonne Date/Heure
-    # Coerce les dates non conformes à NaT
-    df['Date_Heure'] = pd.to_datetime(df['Date_Heure_GMT'], format='%Y/%m/%d %I:%M:%S %p %Z', errors='coerce')
-
-
-    #  Suppression des Lignes Non Valides 
-    
-    initial_count = len(df)
-
-    df.dropna(subset=['Date_Heure'], inplace=True)
-    
-    # Supprimer les lignes où les deux avis nettoyés sont vides 
-    df = df[
-        (df['Avis_Positif_Clean'] != '') | (df['Avis_Negatif_Clean'] != '')
+def main():
+    df = pd.read_csv(INPUT_FILE)
+    df.columns = [
+        "timestamp",
+        "positive_feedback",
+        "negative_feedback",
     ]
 
-    final_count = len(df)
-    
-    print(f"\nNombre de lignes invalides supprimées : {initial_count - final_count}")
+    normalized = pd.concat(
+        [
+            df[["timestamp", "positive_feedback"]]
+            .rename(columns={"positive_feedback": "text"})
+            .assign(sentiment="positif"),
+            df[["timestamp", "negative_feedback"]]
+            .rename(columns={"negative_feedback": "text"})
+            .assign(sentiment="negatif"),
+        ],
+        ignore_index=True,
+    )
+
+    normalized["text"] = normalized["text"].fillna("").astype(str).str.strip()
+    normalized = normalized[normalized["text"] != ""].copy()
+
+    os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
+    normalized.to_csv(OUTPUT_FILE, index=False, encoding="utf-8")
+
+    print(f"Collecte normalisee sauvegardee dans : {OUTPUT_FILE}")
+    print(f"Nombre de lignes : {len(normalized)}")
 
 
-    # --- 5. Enregistrement du Résultat ---
-
-    final_cols = ['Date_Heure', 'Avis_Positif_Clean', 'Avis_Negatif_Clean', 'Avis_Positif', 'Avis_Negatif']
-    df[final_cols].to_csv(OUTPUT_FILENAME, index=False, encoding='utf-8')
-
-    print("\nNettoyage Terminé (Version Robuste) ! ")
-    print(f"Les données finales utilisables ont été sauvegardées dans : **{OUTPUT_FILENAME}**")
-    print(f"Nombre d'avis FINAUX utilisables : {final_count}")
-    
-    print("\nAperçu FINAL des données nettoyées ")
-    print(df[['Date_Heure', 'Avis_Positif_Clean', 'Avis_Negatif_Clean']].head())
-
-except Exception as e:
-    print(f"Une erreur fatale est survenue : {e}")
+if __name__ == "__main__":
+    main()

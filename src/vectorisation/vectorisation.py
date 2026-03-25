@@ -1,46 +1,43 @@
 import os
-import pandas as pd
-from sklearn.feature_extraction.text import TfidfVectorizer
+
 import joblib
-from scipy.sparse import save_npz 
+import pandas as pd
+from scipy.sparse import save_npz
+from sklearn.feature_extraction.text import TfidfVectorizer
 
-#  Configuration des fichiers 
+
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-INPUT_FILE = os.path.join(BASE_DIR, "../preprocessing/avis_users_clean.csv")
-OUTPUT_VECTORIZER = os.path.join(BASE_DIR, "./tfidf_vectorizer.pkl")
-OUTPUT_MATRIX = os.path.join(BASE_DIR, ".tfidf_matrix.npz")
-
-#  AJOUT : Création des répertoires de sortie 
-# Extrait le chemin du dossier pour la matrice
-output_matrix_dir = os.path.dirname(OUTPUT_MATRIX)
-os.makedirs(output_matrix_dir, exist_ok=True) 
-
-# Extrait le chemin du dossier pour le vectorizer 
-output_vectorizer_dir = os.path.dirname(OUTPUT_VECTORIZER)
-os.makedirs(output_vectorizer_dir, exist_ok=True)
-print(f"✔️ Répertoires de sortie créés ou vérifiés : {output_matrix_dir}")
+ROOT_DIR = os.path.abspath(os.path.join(BASE_DIR, "../../"))
+INPUT_FILE = os.path.join(ROOT_DIR, "data", "processed", "preprocessed_dataset.csv")
+OUTPUT_VECTORIZER = os.path.join(ROOT_DIR, "models", "tfidf_vectorizer.pkl")
+OUTPUT_MATRIX = os.path.join(ROOT_DIR, "data", "processed", "tfidf_matrix.npz")
 
 
-# Chargement des données 
-print(f" Chargement des données depuis {INPUT_FILE}...")
-df_clean = pd.read_csv(INPUT_FILE)
-corpus = df_clean['clean_text'].fillna('').astype(str)
+def main():
+    os.makedirs(os.path.dirname(OUTPUT_VECTORIZER), exist_ok=True)
+    os.makedirs(os.path.dirname(OUTPUT_MATRIX), exist_ok=True)
 
-# TF-IDF Vectorizer 
-vectorizer = TfidfVectorizer(
-    analyzer='word',
-    ngram_range=(1,2),
-    min_df=5,
-    max_features=5000
-)
+    print(f"Chargement des donnees depuis {INPUT_FILE}...")
+    df_clean = pd.read_csv(INPUT_FILE)
+    corpus = df_clean["clean_text"].fillna("").astype(str)
 
-print(" Création de la matrice TF-IDF...")
-tfidf_matrix = vectorizer.fit_transform(corpus)
+    vectorizer = TfidfVectorizer(
+        analyzer="word",
+        ngram_range=(1, 2),
+        min_df=5,
+        max_features=5000,
+    )
 
-# Sauvegarde 
-joblib.dump(vectorizer, OUTPUT_VECTORIZER)
-save_npz(OUTPUT_MATRIX, tfidf_matrix, compressed=True) 
+    print("Creation de la matrice TF-IDF...")
+    tfidf_matrix = vectorizer.fit_transform(corpus)
 
-print(f"Vectorizer sauvegardé : {OUTPUT_VECTORIZER}")
-print(f"Matrice TF-IDF sauvegardée : {OUTPUT_MATRIX}")
-print(f"Dimensions de la matrice : {tfidf_matrix.shape}")
+    joblib.dump(vectorizer, OUTPUT_VECTORIZER)
+    save_npz(OUTPUT_MATRIX, tfidf_matrix, compressed=True)
+
+    print(f"Vectorizer sauvegarde : {OUTPUT_VECTORIZER}")
+    print(f"Matrice TF-IDF sauvegardee : {OUTPUT_MATRIX}")
+    print(f"Dimensions de la matrice : {tfidf_matrix.shape}")
+
+
+if __name__ == "__main__":
+    main()
